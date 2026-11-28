@@ -9,6 +9,8 @@ routinely does change gate verdicts — read every ⚠ entry before bumping a pi
 
 ## Unreleased
 
+- **Declares spec ⟨0.44⟩.** The SPEC §4 `dispatchesOn` clarification matches what candor-java already does (PART 92 `c14_supertrait_member` passes); no behaviour change. Docs and the jbang catalog description name 0.44.
+
 ## [0.43.0] — 2026-11-19
 
 - jbang catalog points at the published `v0.43.0` jar.

@@ -11,6 +11,7 @@ routinely does change gate verdicts — read every ⚠ entry before bumping a pi
 
 ## [0.44.1] — 2026-11-28
 
+- jbang catalog points at the published `v0.44.1` jar.
 - Version alignment with the 0.44.1 family patch (the rust and swift floor lanes and the swift no-execution fix). No behaviour change in candor-java.
 
 ## [0.44.0] — 2026-11-28

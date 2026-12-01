@@ -9,6 +9,11 @@ routinely does change gate verdicts — read every ⚠ entry before bumping a pi
 
 ## Unreleased
 
+## [0.44.3] — 2026-12-01
+
+- Version alignment with the 0.44.3 family patch (candor-rust's disclosure-only hedge lanes). No behaviour change in candor-java.
+
+
 ## [0.44.2] — 2026-11-30
 
 - jbang catalog points at the published `v0.44.2` jar.
